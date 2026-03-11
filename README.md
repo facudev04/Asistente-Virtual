@@ -1,3 +1,5 @@
+"https://facudev04.github.io/Asistente-Virtual/"
+
 # 🎓 Colegio San José — Secretaría Virtual
 
 Chatbot con IA para la secretaría del Colegio San José. Permite a estudiantes, padres y personal consultar horarios, fechas de exámenes y realizar trámites administrativos de forma rápida a través de un asistente inteligente.
