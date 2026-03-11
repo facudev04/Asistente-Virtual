@@ -14,10 +14,10 @@ Chatbot con IA para la secretaría del Colegio San José. Permite a estudiantes,
 - 💬 Chat flotante con animación de apertura/cierre
 - 🤖 Respuestas en tiempo real con **Google Gemini 2.5 Flash**
 - 📋 Número de consulta único generado por sesión
-- 👤 Derivación a humano al presionar `1` con animación de puntos
+- 👤 Derivación a humano 
 - 📞 Proporciona el teléfono de contacto del colegio automáticamente
 - 🎓 Iconos con **Lucide React**
-- 📱 Diseño responsive para mobile
+- 📱 Diseño responsive para celulares
 
 ---
 
@@ -38,7 +38,7 @@ Chatbot con IA para la secretaría del Colegio San José. Permite a estudiantes,
 ### 1. Clonar el repositorio
 
 ```bash
-git clone https://github.com/tu-usuario/chat-bot.git
+git clone https://github.com/facudev04/Asistente-Virtual
 cd chat-bot
 ```
 
